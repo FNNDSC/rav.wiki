@@ -6,6 +6,8 @@
 
 ### Pacs Query
 
+Assumption that Pacs Query is id #1 in CUBE.
+
 * requested url: `<protocol>://<domain>:<port>/api/v1/plugins/1/instances/`
 
 * request method: `POST`
@@ -39,7 +41,9 @@
 
 ### Pacs Retrieve
 
-* requested url: `<protocol>://<domain>:<port>/api/v1/plugins/1/instances/`
+Assumption that Pacs Retrieve is id #2 in CUBE.
+
+* requested url: `<protocol>://<domain>:<port>/api/v1/plugins/2/instances/`
 
 * request method: `POST`
 
