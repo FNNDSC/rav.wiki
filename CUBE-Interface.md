@@ -1,8 +1,12 @@
 ### Pacs query
 * requested url: `<protocol>://<domain>:<port>/api/v1/plugins/1/instances/`
+
 * request method: `POST`
+
 * payload:
-```
+
+```json
+
 "template" : {
   "data": [
     {
