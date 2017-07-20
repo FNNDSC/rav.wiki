@@ -69,6 +69,14 @@ Assumption that Pacs Retrieve is id #2 in CUBE.
       "name": "server_port",
       "value": "4242"
     },
+    {
+      "name": "previous_id",
+      "value": "13"
+    },
+    {
+      "name": "series_uids",
+      "value": "1,0"
+    }
   ]
 }
 
