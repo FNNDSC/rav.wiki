@@ -1,4 +1,9 @@
-### Pacs query
+- [Plugins](#plugins)
+  * [Pacs Query](#pacs-query)
+
+## Plugins
+
+### Pacs Query
 * requested url: `<protocol>://<domain>:<port>/api/v1/plugins/1/instances/`
 
 * request method: `POST`
