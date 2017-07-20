@@ -6,7 +6,11 @@
 
 ### Pacs Query
 
-Assumption that Pacs Query is id #1 in CUBE.
+#### Pre-condition
+
+Pacs Query is id #1 in CUBE.
+
+#### Call specifications
 
 * requested url: `<protocol>://<domain>:<port>/api/v1/plugins/1/instances/`
 
@@ -41,7 +45,11 @@ Assumption that Pacs Query is id #1 in CUBE.
 
 ### Pacs Retrieve
 
-Assumption that Pacs Retrieve is id #2 in CUBE.
+#### Pre-condition
+
+Pacs Retrieve is id #2 in CUBE.
+
+#### Call specifications
 
 * requested url: `<protocol>://<domain>:<port>/api/v1/plugins/2/instances/`
 
