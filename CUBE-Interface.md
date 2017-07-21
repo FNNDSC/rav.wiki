@@ -238,6 +238,8 @@ Pacs Retrieve is id #2 in CUBE.
 
 The "previous plugin" must contain a "success.txt" file formatted as above.
 
+The "previous plugin instance" is id #13
+
 "series_uids" specified in the "retrieve" query are used to retrieve a specific series from "success.txt".
 
 #### Call specifications
